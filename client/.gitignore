@@ -4,7 +4,6 @@ logs
 npm-debug.log*
 
 # Dependencies
-node_modules
 
 # Build outputs
 dist
@@ -12,7 +11,6 @@ dist-ssr
 *.local
 
 # Env files
-.env
 .env.local
 .env.*.local
 
