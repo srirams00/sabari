@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# SQLite database files
+database/*.db
+database/*.db-wal
+database/*.db-shm
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+
+# User-uploaded images
+uploads/profiles/*
+!uploads/profiles/.gitkeep
+uploads/covers/*
+!uploads/covers/.gitkeep
+uploads/portfolios/*
+!uploads/portfolios/.gitkeep
+
+# Logs
+logs/
+*.log
+npm-debug.log*
